@@ -23,8 +23,8 @@
         <jaxb.api.version>2.3.0</jaxb.api.version>
         <org.glassfish.version>4.0.2</org.glassfish.version>
         <springframework.plugin.version>2.0.0.RELEASE</springframework.plugin.version>
-        <zusammen.version>1.0.2</zusammen.version>
-        <sdc-be-common.version>1.12.0</sdc-be-common.version>
+        <zusammen.version>1.2.0</zusammen.version>
+        <sdc-be-common.version>2.0.0</sdc-be-common.version>
         <logstash-logback-encoder.version>7.3</logstash-logback-encoder.version>
         <testcontainers.version>1.19.1</testcontainers.version>
         <opentelemetry-instrumentation.version>2.32.0</opentelemetry-instrumentation.version>
@@ -312,22 +312,12 @@
             <groupId>org.onap.sdc.sdc-be-common</groupId>
             <artifactId>versioning-lib</artifactId>
             <version>${sdc-be-common.version}</version>
-            <exclusions>
-                <exclusion>
-                    <groupId>org.springframework.boot</groupId>
-                    <artifactId>spring-boot-starter-data-cassandra</artifactId>
-                </exclusion>
-            </exclusions>
         </dependency>
         <dependency>
             <groupId>org.onap.sdc.sdc-be-common</groupId>
             <artifactId>zusammen-lib</artifactId>
             <version>${sdc-be-common.version}</version>
             <exclusions>
-                <exclusion>
-                    <groupId>org.springframework.boot</groupId>
-                    <artifactId>spring-boot-starter-data-cassandra</artifactId>
-                </exclusion>
                 <exclusion>
                     <artifactId>jnr-posix</artifactId>
                     <groupId>com.github.jnr</groupId>
@@ -338,11 +328,11 @@
                 </exclusion>
                 <exclusion>
                     <artifactId>zusammen-sdk</artifactId>
-                    <groupId>com.amdocs.zusammen</groupId>
+                    <groupId>org.onap.sdc.zusammen</groupId>
                 </exclusion>
                 <exclusion>
                     <artifactId>zusammen-commons-configuration</artifactId>
-                    <groupId>com.amdocs.zusammen</groupId>
+                    <groupId>org.onap.sdc.zusammen</groupId>
                 </exclusion>
                 <exclusion>
                     <groupId>io.netty</groupId>
@@ -356,12 +346,12 @@
             <version>${jaxb.api.version}</version>
         </dependency>
         <dependency>
-            <groupId>com.amdocs.zusammen</groupId>
+            <groupId>org.onap.sdc.zusammen</groupId>
             <artifactId>zusammen-sdk</artifactId>
             <version>${zusammen.version}</version>
         </dependency>
         <dependency>
-            <groupId>com.amdocs.zusammen</groupId>
+            <groupId>org.onap.sdc.zusammen</groupId>
             <artifactId>zusammen-commons-configuration</artifactId>
             <version>${zusammen.version}</version>
         </dependency>
